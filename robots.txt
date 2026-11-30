@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://cashewdevs.github.io/lugar-lang/sitemap.xml
